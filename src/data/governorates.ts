@@ -1,0 +1,28 @@
+import type { Governorate } from '../types'
+
+export const governorates: Governorate[] = [
+  { id: 'tunis', name: { fr: 'Tunis', en: 'Tunis' } },
+  { id: 'ariana', name: { fr: 'Ariana', en: 'Ariana' } },
+  { id: 'ben-arous', name: { fr: 'Ben Arous', en: 'Ben Arous' } },
+  { id: 'manouba', name: { fr: 'Manouba', en: 'Manouba' } },
+  { id: 'nabeul', name: { fr: 'Nabeul', en: 'Nabeul' } },
+  { id: 'zaghouan', name: { fr: 'Zaghouan', en: 'Zaghouan' } },
+  { id: 'bizerte', name: { fr: 'Bizerte', en: 'Bizerte' } },
+  { id: 'beja', name: { fr: 'Béja', en: 'Beja' } },
+  { id: 'jendouba', name: { fr: 'Jendouba', en: 'Jendouba' } },
+  { id: 'kef', name: { fr: 'Le Kef', en: 'Le Kef' } },
+  { id: 'siliana', name: { fr: 'Siliana', en: 'Siliana' } },
+  { id: 'kairouan', name: { fr: 'Kairouan', en: 'Kairouan' } },
+  { id: 'kasserine', name: { fr: 'Kasserine', en: 'Kasserine' } },
+  { id: 'sidi-bouzid', name: { fr: 'Sidi Bouzid', en: 'Sidi Bouzid' } },
+  { id: 'sousse', name: { fr: 'Sousse', en: 'Sousse' } },
+  { id: 'monastir', name: { fr: 'Monastir', en: 'Monastir' } },
+  { id: 'mahdia', name: { fr: 'Mahdia', en: 'Mahdia' } },
+  { id: 'sfax', name: { fr: 'Sfax', en: 'Sfax' } },
+  { id: 'gafsa', name: { fr: 'Gafsa', en: 'Gafsa' } },
+  { id: 'tozeur', name: { fr: 'Tozeur', en: 'Tozeur' } },
+  { id: 'kebili', name: { fr: 'Kébili', en: 'Kebili' } },
+  { id: 'gabes', name: { fr: 'Gabès', en: 'Gabes' } },
+  { id: 'medenine', name: { fr: 'Médenine', en: 'Medenine' } },
+  { id: 'tataouine', name: { fr: 'Tataouine', en: 'Tataouine' } },
+]
